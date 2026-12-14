@@ -1351,3 +1351,29 @@ body:has(.current-redeemable-card-div, .offers-form) .navbar-div #redemption-off
 .checkin-form .feedback-share-div {
   display: none;
 }
+
+/* Consent checkboxes: center each box on its label text, keep the original font */
+.iframe-container form .form-group.checkbox,
+.iframe-container form .form-group.checkbox > label {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.iframe-container form .form-group.checkbox label {
+  margin: 0;
+  padding: 0;
+}
+
+.iframe-container form .form-group.checkbox {
+  margin-top: 1.5rem;
+}
+
+.iframe-container form .form-group.checkbox input[type=checkbox] {
+  margin: 0;
+}
+
+/* Space between the SMS opt-in and the Cloudflare check */
+.iframe-container form .captcha-div {
+  margin-top: 1rem;
+}
