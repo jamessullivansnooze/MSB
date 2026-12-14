@@ -1377,3 +1377,21 @@ body:has(.current-redeemable-card-div, .offers-form) .navbar-div #redemption-off
 .iframe-container form .captcha-div {
   margin-top: 1rem;
 }
+
+
+/* Login: stack the Cloudflare check above the centered submit button */
+.iframe-container form .submit-div:has(.g-recaptcha) {
+  flex-direction: column;
+  align-items: center;
+}
+
+.iframe-container form .submit-div .g-recaptcha {
+  align-self: flex-start;
+  margin-top: 1.5rem;
+}
+
+/* Login: give "Forgot Password?" its own space under the button */
+.iframe-container .login-form .forgot-div {
+  margin: 1rem 0 1.5rem;
+  text-align: center;
+}
